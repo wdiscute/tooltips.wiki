@@ -4,6 +4,7 @@
 > This means that if you wish to modify or add new translation keys all you need is to edit an existing `en_us.json` (or whatever other language you want!) or make your own through a resourcepack as usual!
 
 # How to use
+In your translation file do something like:
 
 ```
   "tooltip.minecraft.diamond.name" : "<rgb>Diamond!</rgb>",
