@@ -1,4 +1,4 @@
-> [!NOTE] 
+> [!TIP] 
 > All of LibTooltips' tooltips are driven through Translation Keys. 
 > 
 > This means that if you wish to modify or add new translation keys all you need is to edit an existing `en_us.json` (or whatever other language you want!) or make your own through a resourcepack as usual!
@@ -31,12 +31,34 @@ If you wish to add colors to your tooltips or item names, all you need to do is 
 
 `"tooltip.minecraft.diamond.0" : "This text <rgb>will be RGB</rgb> now!"`
 
+![output](https://github.com/user-attachments/assets/9d89b672-2b55-4742-aaac-aa0a5ff8f992)
+
+`"tooltip.minecraft.diamond.0" : "This tooltip has a nice <gradient-00>red-orange gradient</gradient-10>. wow!"`
+
+![output](https://github.com/user-attachments/assets/25f95109-d096-45d2-8cb8-7da9f5167ae8)
+
+Now pulling it all together:
+
+```
+  "tooltip.minecraft.diamond.name" : "<rgb>Diamond!</rgb>",
+  "tooltip.minecraft.diamond.0" : "wow a fancy <rgb>description!</rgb> very <gradient-03>cool</gradient-30> description me thinks.",
+  "tooltip.minecraft.diamond.1" : "You can add <rgb>more lines</rgb> by just simply doing .1 .2 etc!",
+  "tooltip.minecraft.diamond.2" : "<gradient-30>You can define a gradient like this!</gradient-60>",
+  "tooltip.minecraft.diamond.3" : "The 30 and 60 refer to a scale from 00 to 99 for the hue.",
+  "tooltip.minecraft.diamond.4" : "",
+  "tooltip.minecraft.diamond.5" : "You can make a 'line break' by just leaving the translation empty like this.",
+
+  "tooltip.minecraft.diamond.7" : "skipping a number will stop the tooltip 'cycle', so don't do that. this text will never be rendered",
+  "tooltip.minecraft.diamond.8" : "This works with any item or block, not just your mod or vanilla!"
+```
+
+![output2](https://github.com/user-attachments/assets/67754bac-f46a-4063-9da0-a1ebb35a2748)
 
 
+## Editing the [Shift] text
 
-
-
-
-### Editing the [Shift] text
-
-LibTooltips will automatically add the `[Shift]` text. If you wish to change this text
+LibTooltips will automatically add the `[Shift]` text. If you wish to change this text you need to overrite the following translation keys to whatever you wish to use instead.
+```
+  "tooltip.libtooltips.generic.shift_up": "⏬ §l§3[Shift]§r ⏬",
+  "tooltip.libtooltips.generic.shift_down": "⏫ §l§6[Shift]§r ⏫",
+```
