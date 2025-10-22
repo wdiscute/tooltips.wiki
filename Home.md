@@ -6,4 +6,4 @@
 
 - [I want to edit existing tooltips or add new ones for my modpack!](https://github.com/wdiscute/tooltips/wiki/For-Modpack-Developers)
 
--[I want to join the discord!](https://discord.gg/tCs89QTuzn)
+- [I want to join the discord!](https://discord.gg/tCs89QTuzn)
