@@ -1,4 +1,4 @@
-# Adding LibTooltips to your 
+# Adding LibTooltips
 
 LibTooltips is hosted on [Favouriteless](https://github.com/Favouriteless)' Maven! Thank you so much <3
 
@@ -35,8 +35,10 @@ Now all you need to do is reload gradle and you should have access to LibTooltip
 There is only one class (excluding the config) which is under `com.wdiscute.libtooltips`
 
 
-# Using LibTooltips RGB for other stuff
+# Using LibTooltips
 
-LibTooltip's methods are all public so you are free to use them for anything you wish. 
+LibTooltip's methods are all public so you are free to use them for anything you wish.
+
+For example, if I wanted to use the text `this is in <rgb>RGB!</rgb>` in my UI I could call `Tooltips#decodeString` which would return me a `Component` for me to use however I want.
 
 Ready to add your tooltips through translation keys now? Head over to the [Modpack Developers area!](https://github.com/wdiscute/tooltips/wiki/For-Modpack-Developers)
