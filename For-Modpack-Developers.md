@@ -3,8 +3,6 @@
 > 
 > This means that if you wish to modify or add new translation keys all you need is to edit an existing `en_us.json` (or whatever other language you want!) or make your own through a resourcepack as usual!
 
-
-
 ## Adding a Tooltip to an Item
 To add a tooltip all you need to do is add a key inside your translation file following this syntax:
 
@@ -37,7 +35,7 @@ If you wish to add colors to your tooltips or item names, all you need to do is 
 
 ![output](https://github.com/user-attachments/assets/25f95109-d096-45d2-8cb8-7da9f5167ae8)
 
-Now pulling it all together:
+## Now pulling it all together:
 
 ```
   "tooltip.minecraft.diamond.name" : "<rgb>Diamond!</rgb>",
