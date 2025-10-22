@@ -1,6 +1,9 @@
-### All of LibTooltips' tooltips are driven through Translation Keys. 
+> [!NOTE] 
+> All of LibTooltips' tooltips are driven through Translation Keys. 
+> 
+> This means that if you wish to modify or add new translation keys all you need is to edit an existing `en_us.json` (or whatever other language you want!) or make your own through a resourcepack as usual!
 
-This means that if you wish to modify or add new translation keys all you need is to edit an existing `en_us.json` (or whatever other language you want!) or make your own inside a resourcepack with whatever tooltips you want!
+
 
 ## Adding a Tooltip to an Item
 To add a tooltip all you need to do is add a key inside your translation file following this syntax:
