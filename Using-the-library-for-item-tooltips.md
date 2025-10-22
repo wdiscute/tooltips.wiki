@@ -1,1 +1,0 @@
-All of LibTooltips' tooltips are driven through Translation Keys
