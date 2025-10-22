@@ -3,7 +3,7 @@
 > 
 > This means that if you wish to modify or add new translation keys all you need is to edit an existing `en_us.json` (or whatever other language you want!) or make your own through a resourcepack as usual!
 
-### How it works
+# How to use
 
 ```
   "tooltip.minecraft.diamond.name" : "<rgb>Diamond!</rgb>",
