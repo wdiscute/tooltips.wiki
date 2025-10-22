@@ -38,3 +38,5 @@ There is only one class (excluding the config) which is under `com.wdiscute.libt
 # Using LibTooltips RGB for other stuff
 
 LibTooltip's methods are all public so you are free to use them for anything you wish. 
+
+Ready to add your tooltips through translation keys now? Head over to the [Modpack Developers area!](https://github.com/wdiscute/tooltips/wiki/For-Modpack-Developers)
