@@ -37,7 +37,7 @@ Similar to "shift" tooltips, add a translation key like so
 
 ##Available tags
 
-Currently LibTooltips only comes bundled with the `<ltrgb>` tag! To add a new tag and text processor check the developer's wiki page.
+Currently LibTooltips only comes bundled with the `<ltrgb>` tag! To add a new tag and text processor check the Mod Developer's wiki page.
 
 ## Editing the [Shift] text
 
