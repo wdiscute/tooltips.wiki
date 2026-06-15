@@ -1,20 +1,17 @@
 > [!TIP] 
 > All of LibTooltips' tooltips are driven through Translation Keys. 
 > 
-> This means that if you wish to modify or add new translation keys all you need is to edit an existing `en_us.json` (or whatever other language you want!) or make your own through a resourcepack as usual!
+> This means that if you wish to modify or add new tooltips all you need is to edit the language file (`assets/minecraft/lang/en_us.json` for english) and add your translations! LibTooltips will handle everything else.
 
 # How to use
 In your translation file do something like:
 
 ```
-  "tooltip.minecraft.diamond.0" : "wow a fancy <wave><rainbow>Glowing wavy rainbow!</rainbow></wave>",
+  "tooltip.minecraft.diamond.0" : "wow a fancy <ltrgb>RGB rainbow!</ltrgb>",
   "tooltip.minecraft.diamond.1" : "You can add more lines by just simply doing .1 .2 etc!",
-  "tooltip.minecraft.diamond.2" : "This library uses TysonTheEmber's awesome text API,",
-  "tooltip.minecraft.diamond.3" : "meaning you can do lots of <grad hue=true from=330000 to=333300 f=0.3>Fancy Stuff!</grad>",
-  "tooltip.minecraft.diamond.4" : "Check their docs at tysontheember.dev to learn more!",
 ```
 
-![output2](https://github.com/user-attachments/assets/67754bac-f46a-4063-9da0-a1ebb35a2748)
+![image](https://github.com/user-attachments/assets/f3df97fd-1ec3-421b-b3ea-98b58d27433c)
 
 
 ## Adding a Tooltip to an Item
