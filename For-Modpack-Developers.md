@@ -46,8 +46,11 @@ This processor will color the text inside based on parameters given to it.
 ### The available parameters are:
 
 `color=FF33AA` or `c=FF33AA` - Add a color to the cycle
+
 `phase=1` or `p=1` - Set the phase speed (how far ahead in color each letter is)
+
 `wave=10` or `w=10` - Set the duration of the wave (how long each cycle lasts)
+
 `uniform` - The entire text will be colored uniformly
 
 `"tooltip.minecraft.diamond.0" : "Such a <ltcolor>c=ffCC66;configurable color syntax!</ltcolor> wow"`
