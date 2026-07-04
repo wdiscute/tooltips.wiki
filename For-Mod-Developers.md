@@ -22,6 +22,7 @@ dependencies {
 ```
 
 Now reload gradle and you should have access to LibTooltip!
+
 Note: When using forge's gradle plugin you might need to `fg.deObf()`
 
 # Adding Tooltips to an item
