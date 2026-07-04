@@ -17,7 +17,7 @@ After adding the repository, you can then add LibTooltip as a jar-in-jar depende
 ```
 dependencies {
     //libtooltips
-    jarJar(implementation("maven.modrinth:libtooltips:2.2-NEOFORGE-1.21.1"))
+    jarJar(implementation("maven.modrinth:libtooltips:2.3.1-NEOFORGE-1.21.1"))
 }
 ```
 
