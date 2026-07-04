@@ -24,6 +24,33 @@ dependencies {
 Now reload gradle and you should have access to LibTooltip!
 Note: When using forge's gradle plugin you might need to `fg.deObf()`
 
+# Adding Tooltips to an item
+There are a few ways to add tooltips to items. 
+
+## Translation Keys
+
+The first and easiest is simply using a translation key in the format `tooltip.namespace.path.0`.
+
+For example, if I wanted to add a tooltip to a stone sword I would add to my translation file something such as:
+
+```
+  "tooltip.minecraft.end_rod.0" : "A shiny End Rod.",
+  "tooltip.minecraft.end_rod.1" : "Usually found in End Cities, these rods light up the way to the skies."
+```
+
+![image](https://github.com/user-attachments/assets/bf2d37e9-8d6e-4845-b6fd-c132f9bda104)
+
+
+## Data Components
+
+You may also add the Data Component `Tooltips.TOOLTIP_SHIFT` and `Tooltips.TOOLTIP_ALWAYS` to your ItemStack. Both are of type `List<String>` and will resolve as a  translation key and the included tags in that translation key. You may also use this as raw text, as long as that raw text doesn't correspond to a valid translation key.
+
+## Item Tooltip Interface
+
+LibTooltips also exposes an interface in `Tooltips.ItemTooltip` which you may implement in your item class. 
+
+The interface includes two methods, `getAlwaysTooltips` and `getShiftTooltips`, both of which have access to the ItemStack to allow for dynamically provided tooltips.
+
 # Adding a new processor
 
 To add a new processor simply call `Tooltips#registerProcessor` passing in your TriFunction which returns a MutableComponent based on the input text.
