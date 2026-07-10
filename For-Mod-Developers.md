@@ -32,7 +32,7 @@ There are a few ways to add tooltips to items.
 
 The first and easiest is simply using a translation key in the format `tooltip.namespace.path.0`.
 
-For example, if I wanted to add a tooltip to a stone sword I would add to my translation file something such as:
+For example, if I wanted to add a tooltip to an end rod I would add to my translation file something such as:
 
 ```
   "tooltip.minecraft.end_rod.0" : "A shiny End Rod.",
